@@ -1,0 +1,20 @@
+# Arquivos de Build do Maven
+target/
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# Arquivos de IDE (IntelliJ, VS Code, Eclipse)
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
